@@ -745,7 +745,7 @@ function CONDITIONALS.NUMBER_HUMIDITY(tParams)
     end
 end
 
-function CONDITIONALS.NUMBER_TEMPERATURE_LEVEL(tParams)
+function CONDITIONALS.NUMBER_TEMPERATURE(tParams)
     if Properties["Temperature"] ~= "Unknown" then
         local logic = tParams["LOGIC"]
         local strValue = tParams["VALUE"]
@@ -897,13 +897,13 @@ function CONDITIONALS.LIST_LIGHT_REPORT_MODE(tParams)
     return C4:EvaluateExpression(logic, Properties["Light Report Mode"], strValue)
 end
 
-function CONDITIONALS.LIST_SCHEDULE_START_TIME(tParams)
+function CONDITIONALS.STRING_SCHEDULE_START_TIME(tParams)
     local logic = tParams["LOGIC"]
     local strValue = tParams["VALUE"]
     return C4:EvaluateExpression(logic, Properties["Schedule Start Time"], strValue)
 end
 
-function CONDITIONALS.LIST_SCHEDULE_END_TIME(tParams)
+function CONDITIONALS.STRING_SCHEDULE_END_TIME(tParams)
     local logic = tParams["LOGIC"]
     local strValue = tParams["VALUE"]
     return C4:EvaluateExpression(logic, Properties["Schedule End Time"], strValue)
